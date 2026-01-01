@@ -1,0 +1,31 @@
+{
+  "name": "rmb-words",
+  "version": "1.4.0",
+  "description": "把金额写成中文大写（壹佰元零伍分），也能把大写读回数字",
+  "license": "MIT",
+  "type": "module",
+  "source": "src/index.js",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "rmb",
+    "chinese",
+    "amount",
+    "大写金额"
+  ],
+  "scripts": {
+    "build": "parcel build"
+  },
+  "dependencies": {
+    "@rmb-words/shared": "0.3.0"
+  }
+}

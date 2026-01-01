@@ -1,0 +1,8 @@
+{
+  "name": "@rmb-words/shared",
+  "version": "0.3.0",
+  "private": true,
+  "description": "rmb-words 和演示站共用的金额解析、舍入与大写字表（仓库内部包，不单独发布）",
+  "type": "module",
+  "main": "src/index.js"
+}

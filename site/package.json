@@ -1,0 +1,16 @@
+{
+  "name": "rmb-words-site",
+  "version": "1.4.0",
+  "private": true,
+  "description": "rmb-words 的在线演示页（GitHub Pages）",
+  "type": "module",
+  "source": "src/index.html",
+  "scripts": {
+    "dev": "parcel",
+    "build": "parcel build"
+  },
+  "dependencies": {
+    "@rmb-words/shared": "0.3.0",
+    "rmb-words": "1.4.0"
+  }
+}

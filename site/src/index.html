@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>rmb-words 演示：金额大写</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>金额大写</h1>
+      <form id="to-upper">
+        <label for="amount">小写金额</label>
+        <input id="amount" name="amount" inputmode="decimal" autocomplete="off" placeholder="例如 1,004.05" />
+        <select id="rounding" name="rounding">
+          <option value="half-up">四舍五入</option>
+          <option value="half-even">银行家舍入</option>
+          <option value="reject">多于两位小数报错</option>
+        </select>
+        <p class="hint" id="hint"></p>
+        <output id="upper"></output>
+        <output id="formatted"></output>
+      </form>
+      <form id="from-upper">
+        <label for="upper-text">大写金额</label>
+        <input id="upper-text" name="upper-text" autocomplete="off" placeholder="例如 壹佰元零伍分" />
+        <output id="decimal"></output>
+      </form>
+      <footer>由 <a href="https://www.npmjs.com/package/rmb-words">rmb-words</a> 驱动</footer>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

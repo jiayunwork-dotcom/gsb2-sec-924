@@ -1,0 +1,17 @@
+{
+  "name": "rmb-words-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/shared",
+    "packages/rmb-words",
+    "site"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "dev": "npm run dev -w site",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  }
+}
