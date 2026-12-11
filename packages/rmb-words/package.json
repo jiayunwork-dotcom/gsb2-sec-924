@@ -14,8 +14,23 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "src"
   ],
+  "targets": {
+    "main": {
+      "optimize": true,
+      "includeNodeModules": [
+        "@rmb-words/shared"
+      ]
+    },
+    "module": {
+      "optimize": true,
+      "includeNodeModules": [
+        "@rmb-words/shared"
+      ]
+    }
+  },
   "keywords": [
     "rmb",
     "chinese",
@@ -23,9 +38,12 @@
     "大写金额"
   ],
   "scripts": {
-    "build": "parcel build"
+    "build": "parcel build",
+    "prebuild": "node ../../scripts/clean-dir.mjs dist",
+    "postbuild": "node ../../scripts/fix-source-maps.mjs dist --lib-src",
+    "prepack": "npm run build"
   },
-  "dependencies": {
+  "devDependencies": {
     "@rmb-words/shared": "0.3.0"
   }
 }

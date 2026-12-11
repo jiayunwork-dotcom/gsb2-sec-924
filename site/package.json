@@ -7,7 +7,9 @@
   "source": "src/index.html",
   "scripts": {
     "dev": "parcel",
-    "build": "parcel build"
+    "build": "parcel build",
+    "prebuild": "node ../scripts/clean-dir.mjs dist",
+    "postbuild": "node ../scripts/fix-source-maps.mjs dist"
   },
   "dependencies": {
     "@rmb-words/shared": "0.3.0",
